@@ -15,8 +15,8 @@ export interface Journal {
 export const journals: Journal[] = [
   {
     slug: "national-dialogue-prospects-research-paper",
-    title: "Ethiopia's National Dialogue Commission: Prospects for the Somali Region",
-    subtitle: "An assessment of awareness, historical grievances, and pathways to a more inclusive and effective process.",
+    title: "Ethiopia's National Dialogue: Prospects for the Somali Region",
+    subtitle: "An assessment of awareness, historical grievances, and pathways to a more inclusive and effective national dialogue process.",
     description:
       "A mixed-methods study of regional awareness, confidence, representation, historical grievances, and the conditions needed for Ethiopia's national dialogue to produce durable outcomes in the Somali Region.",
     kind: "Research Paper",
@@ -27,8 +27,8 @@ export const journals: Journal[] = [
   },
   {
     slug: "national-dialogue-prospects-policy-brief",
-    title: "Ethiopia's National Dialogue Commission: Prospects for the Somali Region",
-    subtitle: "A survey-based assessment of awareness, expectations, and pathways to a more inclusive dialogue process.",
+    title: "Ethiopia's National Dialogue: Prospects for the Somali Region",
+    subtitle: "A survey-based assessment of awareness, expectations, and pathways to a more inclusive and effective dialogue process.",
     description:
       "A concise policy brief on the communication, inclusion, representation, transparency, and implementation priorities that will shape the national dialogue's legitimacy in the Somali Region.",
     kind: "Policy Brief",

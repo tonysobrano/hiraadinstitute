@@ -34,6 +34,21 @@ export function HomePageContent({ c, newsItems, events }: HomePageContentProps) 
 
   const recentEvents = events.slice(0, 4);
 
+  const partners = [
+    { name: "OWS Development Fund", image: "ows-development-fund.png" },
+    { name: "Institute for Strategic and International Research (ISIR)", image: "isir.jpg" },
+    { name: "Jigjiga University", image: "jigjiga-university.webp" },
+    { name: "University of Kabridahar", image: "university-of-kabridahar.webp" },
+    { name: "Centre for Dialogue, Research and Cooperation (CDRC)", image: "cdrc.png" },
+    { name: "Hankaal Institute", image: "hankaal-institute.png" },
+    { name: "Somali Region", image: "somali-region-emblem.png" },
+    { name: "Masaf Development Organization", image: "masaf-development-organization.png" },
+    { name: "Rift Valley Institute", image: "rift-valley-institute.png" },
+    { name: "Conciliation Resources", image: "conciliation-resources.png" },
+    { name: "OYES Global Foundation", image: "oyes-global-foundation.jpg" },
+    { name: "Organization for Welfare and Development in Action (OWDA)", image: "owda.png" },
+  ];
+
   const researchAreas = getResearchAreas(c);
 
   return (
@@ -277,7 +292,31 @@ export function HomePageContent({ c, newsItems, events }: HomePageContentProps) 
             <StatItem value={c.t("home.stats.1.value", "15")} label={c.t("home.stats.1.label", "Research Publications")} />
             <StatItem value={c.t("home.stats.2.value", "10")} label={c.t("home.stats.2.label", "Policy Briefs Delivered")} />
             <StatItem value={c.t("home.stats.3.value", "9")} label={c.t("home.stats.3.label", "Public Forums Hosted")} />
-            <StatItem value={c.t("home.stats.4.value", "2")} label={c.t("home.stats.4.label", "Regional Offices")} />
+            <StatItem value={c.t("home.stats.4.value", "1")} label={c.t("home.stats.4.label", "Regional Offices")} />
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--surface home-partners">
+        <div className="container">
+          <SectionIntro
+            eyebrow={c.t("home.partners.eyebrow", "WORKING TOGETHER")}
+            title={c.t("home.partners.title", "Our partners")}
+            description={c.t("home.partners.description", "We work alongside institutions and organizations committed to a stronger, more informed Somali Region.")}
+            size="lg"
+          />
+          <div className="home-partners-grid">
+            {partners.map((partner) => (
+              <div className="home-partner-logo" key={partner.image}>
+                <Image
+                  src={`/images/partners/${partner.image}`}
+                  alt={partner.name}
+                  fill
+                  sizes="(max-width: 600px) 42vw, (max-width: 900px) 25vw, 16vw"
+                  className="home-partner-logo-image"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>
