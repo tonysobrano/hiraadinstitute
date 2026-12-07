@@ -44,7 +44,6 @@ export function HomePageContent({ c, newsItems, events }: HomePageContentProps) 
     { name: "Somali Region", image: "somali-region-emblem.png" },
     { name: "Masaf Development Organization", image: "masaf-development-organization.png" },
     { name: "Rift Valley Institute", image: "rift-valley-institute.png" },
-    { name: "Conciliation Resources", image: "conciliation-resources.png" },
     { name: "OYES Global Foundation", image: "oyes-global-foundation.jpg" },
     { name: "Organization for Welfare and Development in Action (OWDA)", image: "owda.png" },
   ];
