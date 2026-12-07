@@ -86,6 +86,8 @@ const interns = [
   { name: "Ahmed Sheekh Mahamuud", image: "ahmed-sheikh-mohaned.jpg", study: "Medical Laboratory" },
   { name: "Ladan Ahmed Haybe", image: "ladan-ahmed-haybe.jpg", study: "Undergraduate; seventh-year medical intern" },
   { name: "Nasra Mahamed Hassan", image: "nasra-mahamed-hassen.jpg", study: "Human Nutrition" },
+  { name: "Abdirahman Taman Abdi", image: "abdirahman-taman-abdi.jpg", study: "Chemistry" },
+  { name: "Bashir Isman Tukale", image: "bashir-isman-tukale.jpg", study: "Social Work" },
 ];
 
 function TeamPortrait({
@@ -148,11 +150,11 @@ interface AboutPageContentProps {
 export function AboutPageContent({ c }: AboutPageContentProps) {
   const storyImage1 = c.i(
     "about.story.image1",
-    "/images/events/facebook/hiraad-pre-launch-workshop-2024/469714100_122158515128318499_6854909978711075528_n.jpg"
+    "/images/about/story-workshop-discussion.jpg"
   );
   const storyImage2 = c.i(
     "about.story.image2",
-    "/images/events/facebook/education-research-stakeholder-preview-2025/574606027_122215730120318499_3578089242469857428_n.jpg"
+    "/images/about/story-research-training.jpg"
   );
 
   return (
