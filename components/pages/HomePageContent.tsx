@@ -46,6 +46,7 @@ export function HomePageContent({ c, newsItems, events }: HomePageContentProps) 
     { name: "Rift Valley Institute", image: "rift-valley-institute.png" },
     { name: "OYES Global Foundation", image: "oyes-global-foundation.jpg" },
     { name: "Organization for Welfare and Development in Action (OWDA)", image: "owda.png" },
+    { name: "CeNRIS", image: "cenris.png" },
   ];
 
   const researchAreas = getResearchAreas(c);
