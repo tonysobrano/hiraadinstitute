@@ -428,6 +428,20 @@ export function AboutPageContent({ c }: AboutPageContentProps) {
           />
 
           <div className="team-groups">
+            <section className="team-group" aria-labelledby="team-program-heading">
+              <h3 id="team-program-heading">Admins and programs team</h3>
+              <div className="team-grid">
+                {programTeam.map((person) => (
+                  <TeamPortrait
+                    key={person.name}
+                    {...person}
+                    folder="admin-program"
+                    category="Admins and programs team"
+                  />
+                ))}
+              </div>
+            </section>
+
             <section className="team-group" aria-labelledby="team-senior-heading">
               <h3 id="team-senior-heading">Senior researchers</h3>
               <div className="team-grid">
@@ -438,20 +452,6 @@ export function AboutPageContent({ c }: AboutPageContentProps) {
                     folder="senior-researchers"
                     category="Senior researcher"
                     detail="bio"
-                  />
-                ))}
-              </div>
-            </section>
-
-            <section className="team-group" aria-labelledby="team-program-heading">
-              <h3 id="team-program-heading">Admins and programs team</h3>
-              <div className="team-grid">
-                {programTeam.map((person) => (
-                  <TeamPortrait
-                    key={person.name}
-                    {...person}
-                    folder="admin-program"
-                    category="Admins and programs team"
                   />
                 ))}
               </div>

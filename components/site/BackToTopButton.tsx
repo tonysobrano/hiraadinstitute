@@ -47,7 +47,10 @@ export function BackToTopButton() {
         aria-valuemax={100}
         aria-valuenow={progress}
       >
-        <span className="scroll-progress-fill" style={{ width: `${progress}%` }} />
+        <span
+          className="scroll-progress-fill"
+          style={{ transform: `scaleX(${progress / 100})` }}
+        />
       </div>
       <button
         type="button"

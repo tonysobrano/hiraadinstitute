@@ -270,9 +270,13 @@ img {
 
 .scroll-progress-fill {
   display: block;
+  width: 100%;
   height: 100%;
   background: var(--brand-accent);
-  transition: width 100ms linear;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms ease-out;
+  will-change: transform;
 }
 
 .back-to-top {
