@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 
 import { ChunkLoadRecovery } from "@/components/ChunkLoadRecovery";
+import { BackToTopButton } from "@/components/site/BackToTopButton";
 
 import "./globals.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${inter.variable} ${newsreader.variable} ${jetbrains.variable}`}>
         <ChunkLoadRecovery />
         {children}
+        <BackToTopButton />
         <Analytics />
       </body>
     </html>

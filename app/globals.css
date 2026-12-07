@@ -119,7 +119,7 @@ img {
 }
 
 .brand-mark--footer .brand-title {
-  font-size: 18px;
+  font-size: 16px;
   letter-spacing: 0.111em;
 }
 
@@ -257,6 +257,22 @@ img {
     outline: 2px solid color-mix(in srgb, var(--brand-green) 60%, transparent);
     outline-offset: 2px;
   }
+}
+
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 4px;
+  background: color-mix(in srgb, var(--brand-green) 24%, var(--bg-surface));
+  pointer-events: none;
+  z-index: 70;
+}
+
+.scroll-progress-fill {
+  display: block;
+  height: 100%;
+  background: var(--brand-accent);
+  transition: width 100ms linear;
 }
 
 .back-to-top {
@@ -1794,6 +1810,10 @@ img {
 .research-thematic-item {
   min-width: 0;
   scroll-margin-top: 120px;
+}
+
+#publications {
+  scroll-margin-top: 96px;
 }
 
 .research-thematic-item > .icon-card {
@@ -3953,7 +3973,7 @@ img {
   }
 
   .hero-home h1 {
-    font-size: 64px;
+    font-size: clamp(42px, 12vw, 50px);
     line-height: 1.1;
   }
 
@@ -5225,8 +5245,8 @@ img {
 
 .about-mission-vision .dark-panel p:not(.eyebrow) {
   max-width: 25ch;
-  font-family: var(--font-newsreader), serif;
-  font-size: clamp(19px, 1.8vw, 23px);
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
   font-weight: 400;
   line-height: 1.35;
   color: var(--text-on-dark);
@@ -5257,6 +5277,6 @@ img {
 
   .about-mission-vision .dark-panel p:not(.eyebrow) {
     max-width: 34ch;
-    font-size: 20px;
+    font-size: 14px;
   }
 }

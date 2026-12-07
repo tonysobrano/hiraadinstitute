@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const REVEAL_SELECTOR = [
-  "main section",
+  "main section:not(.about-team):not(.team-group)",
   ".icon-card",
   ".compact-card",
   ".info-card",

@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 
-import { BackToTopButton } from "@/components/site/BackToTopButton";
 import { SiteMotion } from "@/components/site/SiteMotion";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -16,7 +15,6 @@ export function PageShell({ children, t }: PageShellProps) {
       <SiteMotion />
       <SiteHeader />
       <main className="site-page">{children}</main>
-      <BackToTopButton />
       <SiteFooter t={t} />
     </>
   );
